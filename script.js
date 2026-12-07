@@ -10,6 +10,8 @@ fetch("data.json")
 
     const state =
       document.getElementById("state");
+      console.log(federal);
+console.log(state);
 
     data.sources.forEach(source => {
 
