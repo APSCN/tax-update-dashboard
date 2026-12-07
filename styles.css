@@ -1,12 +1,37 @@
 body {
     font-family: Arial, sans-serif;
-    background: #f4f6f8;
-    padding: 20px;
+    background:#f4f6f8;
+    padding:25px;
+}
+
+h1 {
+    color:#003366;
 }
 
 .card {
-    background: white;
-    padding: 15px;
-    margin: 10px 0;
-    border-radius: 8px;
+    background:white;
+    padding:15px;
+    margin:12px 0;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+}
+
+.current {
+    color:green;
+    font-weight:bold;
+}
+
+.update {
+    color:red;
+    font-weight:bold;
+}
+
+.review {
+    color:orange;
+    font-weight:bold;
+}
+
+.footer {
+    margin-top:30px;
+    color:gray;
 }
