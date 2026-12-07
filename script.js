@@ -38,9 +38,16 @@ console.log(state);
                 </p>
 
                 <p>
-                    Notes:
-                    ${source.notes}
-                </p>
+    Notes:
+    ${source.notes}
+</p>
+
+<p>
+    <a href="${source.url}"
+       target="_blank">
+       Open Source
+    </a>
+</p>
 
             </div>
         `;
