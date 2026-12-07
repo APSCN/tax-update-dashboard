@@ -2,28 +2,32 @@
   "lastRefresh":"2026-12-07",
 
   "sources":[
+
     {
-      "name":"IRS Publication 15",
+      "name":"Publication 15",
       "group":"Federal",
       "status":"Current",
       "effectiveDate":"Unknown",
-      "notes":"Monitoring for changes"
+      "url":"https://www.irs.gov/publications/p15",
+      "notes":"Federal withholding instructions"
     },
 
     {
-      "name":"IRS Publication 15-T",
+      "name":"Publication 15-T",
       "group":"Federal",
       "status":"Current",
       "effectiveDate":"Unknown",
-      "notes":"Monitoring for changes"
+      "url":"https://www.irs.gov/publications/p15t",
+      "notes":"Federal tax tables"
     },
 
     {
-      "name":"SSA FICA Wage Base",
+      "name":"FICA Wage Base",
       "group":"Federal",
       "status":"Current",
       "effectiveDate":"Unknown",
-      "notes":"Monitoring for changes"
+      "url":"https://www.ssa.gov/oact/cola/cbb.html",
+      "notes":"Social Security wage limits"
     },
 
     {
@@ -31,7 +35,8 @@
       "group":"State",
       "status":"Current",
       "effectiveDate":"Unknown",
-      "notes":"Monitoring for changes"
+      "url":"https://www.dfa.arkansas.gov/income-tax/withholding-tax-branch/withholding-tax-forms-and-instructions/",
+      "notes":"Primary DFA formula document"
     },
 
     {
@@ -39,7 +44,8 @@
       "group":"State",
       "status":"Current",
       "effectiveDate":"Unknown",
-      "notes":"Monitoring for changes"
+      "url":"https://www.dfa.arkansas.gov/income-tax/withholding-tax-branch/withholding-tax-forms-and-instructions/",
+      "notes":"Employee exemption certificate"
     }
   ]
 }
