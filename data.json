@@ -1,51 +1,69 @@
 {
-  "lastRefresh":"2026-12-07",
-
-  "sources":[
-
+  "lastRefresh": "",
+  "sources": [
     {
-      "name":"Publication 15",
-      "group":"Federal",
-      "status":"Current",
-      "effectiveDate":"Unknown",
-      "url":"https://www.irs.gov/publications/p15",
-      "notes":"Federal withholding instructions"
+      "name": "IRS Publication 15 Notification",
+      "group": "Federal",
+      "status": "Current",
+      "effectiveDate": "Unknown",
+      "url": "https://www.irs.gov/forms-pubs/about-publication-15",
+      "notes": "Monitor for Circular E updates and release announcements"
     },
-
     {
-      "name":"Publication 15-T",
-      "group":"Federal",
-      "status":"Current",
-      "effectiveDate":"Unknown",
-      "url":"https://www.irs.gov/publications/p15t",
-      "notes":"Federal tax tables"
+      "name": "IRS Publication 15-T Notification",
+      "group": "Federal",
+      "status": "Current",
+      "effectiveDate": "Unknown",
+      "url": "https://www.irs.gov/forms-pubs/about-publication-15-t",
+      "notes": "Monitor for Publication 15-T update announcements"
     },
-
     {
-      "name":"FICA Wage Base",
-      "group":"Federal",
-      "status":"Current",
-      "effectiveDate":"Unknown",
-      "url":"https://www.ssa.gov/oact/cola/cbb.html",
-      "notes":"Social Security wage limits"
+      "name": "Publication 15 Instructions",
+      "group": "Federal",
+      "status": "Current",
+      "effectiveDate": "Unknown",
+      "url": "https://www.irs.gov/publications/p15",
+      "notes": "Federal withholding instructions"
     },
-
     {
-      "name":"Arkansas Withholding Tax Formula",
-      "group":"State",
-      "status":"Current",
-      "effectiveDate":"Unknown",
-      "url":"https://www.dfa.arkansas.gov/income-tax/withholding-tax-branch/withholding-tax-forms-and-instructions/",
-      "notes":"Primary DFA formula document"
+      "name": "Publication 15-T Instructions",
+      "group": "Federal",
+      "status": "Current",
+      "effectiveDate": "Unknown",
+      "url": "https://www.irs.gov/publications/p15t",
+      "notes": "Federal withholding percentage and wage bracket tables"
     },
-
     {
-      "name":"AR4EC",
-      "group":"State",
-      "status":"Current",
-      "effectiveDate":"Unknown",
-      "url":"https://www.dfa.arkansas.gov/income-tax/withholding-tax-branch/withholding-tax-forms-and-instructions/",
-      "notes":"Employee exemption certificate"
+      "name": "SSA FICA Wage Base",
+      "group": "Federal",
+      "status": "Current",
+      "effectiveDate": "Unknown",
+      "url": "https://www.ssa.gov/oact/cola/cbb.html",
+      "notes": "Monitor Social Security wage base and Medicare changes"
+    },
+    {
+      "name": "Arkansas DFA Withholding Forms",
+      "group": "State",
+      "status": "Current",
+      "effectiveDate": "Unknown",
+      "url": "https://www.dfa.arkansas.gov/income-tax/withholding-tax-branch/withholding-tax-forms-and-instructions/",
+      "notes": "Monitor Arkansas withholding documents and tax tables"
+    },
+    {
+      "name": "Arkansas Withholding Tax Formula",
+      "group": "State",
+      "status": "Current",
+      "effectiveDate": "Unknown",
+      "url": "https://www.dfa.arkansas.gov/income-tax/withholding-tax-branch/withholding-tax-forms-and-instructions/",
+      "notes": "Monitor standard deduction, mid-range limit and dependent allowance"
+    },
+    {
+      "name": "AR4EC",
+      "group": "State",
+      "status": "Current",
+      "effectiveDate": "Unknown",
+      "url": "https://www.dfa.arkansas.gov/income-tax/withholding-tax-branch/withholding-tax-forms-and-instructions/",
+      "notes": "Employee withholding exemption certificate"
     }
   ]
 }
