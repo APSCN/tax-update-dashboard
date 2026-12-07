@@ -1,26 +1,46 @@
-fetch('data.json')
-  .then(response => response.json())
-  .then(data => {
+fetch("data.json")
+.then(res => res.json())
+.then(data => {
 
-    const dashboard =
-      document.getElementById('dashboard');
+    document.getElementById("refreshDate")
+      .innerText = data.lastRefresh;
 
-    data.forEach(item => {
+    const federal =
+      document.getElementById("federal");
 
-      dashboard.innerHTML += `
-        <div class="card">
-          <h2>${item.name}</h2>
+    const state =
+      document.getElementById("state");
 
-          <p>Status:
-          ${item.status}</p>
+    data.sources.forEach(source => {
 
-          <p>Last Checked:
-          ${item.lastChecked}</p>
+        let section =
+          source.group === "Federal"
+            ? federal
+            : state;
 
-        </div>
-      `;
+        section.innerHTML += `
+            <div class="card">
 
+                <h3>${source.name}</h3>
+
+                <p>
+                    Status:
+                    <span class="${source.status.toLowerCase()}">
+                    ${source.status}
+                    </span>
+                </p>
+
+                <p>
+                    Effective Date:
+                    ${source.effectiveDate}
+                </p>
+
+                <p>
+                    Notes:
+                    ${source.notes}
+                </p>
+
+            </div>
+        `;
     });
-
-  });
-  
+});
