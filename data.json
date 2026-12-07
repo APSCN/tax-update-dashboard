@@ -1,5 +1,5 @@
 {
-  "lastRefresh": "",
+  "lastRefresh": "2026-12-07 17:37",
   "sources": [
     {
       "name": "IRS Publication 15 Notification",
@@ -7,7 +7,8 @@
       "status": "Current",
       "effectiveDate": "Unknown",
       "url": "https://www.irs.gov/forms-pubs/about-publication-15",
-      "notes": "Monitor for Circular E updates and release announcements"
+      "notes": "Website reachable (HTTP 200)",
+      "lastChecked": "2026-12-07 17:37"
     },
     {
       "name": "IRS Publication 15-T Notification",
@@ -15,7 +16,8 @@
       "status": "Current",
       "effectiveDate": "Unknown",
       "url": "https://www.irs.gov/forms-pubs/about-publication-15-t",
-      "notes": "Monitor for Publication 15-T update announcements"
+      "notes": "Website reachable (HTTP 200)",
+      "lastChecked": "2026-12-07 17:37"
     },
     {
       "name": "Publication 15 Instructions",
@@ -23,7 +25,8 @@
       "status": "Current",
       "effectiveDate": "Unknown",
       "url": "https://www.irs.gov/publications/p15",
-      "notes": "Federal withholding instructions"
+      "notes": "Website reachable (HTTP 200)",
+      "lastChecked": "2026-12-07 17:37"
     },
     {
       "name": "Publication 15-T Instructions",
@@ -31,7 +34,8 @@
       "status": "Current",
       "effectiveDate": "Unknown",
       "url": "https://www.irs.gov/publications/p15t",
-      "notes": "Federal withholding percentage and wage bracket tables"
+      "notes": "Website reachable (HTTP 200)",
+      "lastChecked": "2026-12-07 17:37"
     },
     {
       "name": "SSA FICA Wage Base",
@@ -39,7 +43,8 @@
       "status": "Current",
       "effectiveDate": "Unknown",
       "url": "https://www.ssa.gov/oact/cola/cbb.html",
-      "notes": "Monitor Social Security wage base and Medicare changes"
+      "notes": "Website reachable (HTTP 403)",
+      "lastChecked": "2026-12-07 17:37"
     },
     {
       "name": "Arkansas DFA Withholding Forms",
@@ -47,7 +52,8 @@
       "status": "Current",
       "effectiveDate": "Unknown",
       "url": "https://www.dfa.arkansas.gov/income-tax/withholding-tax-branch/withholding-tax-forms-and-instructions/",
-      "notes": "Monitor Arkansas withholding documents and tax tables"
+      "notes": "Website reachable (HTTP 403)",
+      "lastChecked": "2026-12-07 17:37"
     },
     {
       "name": "Arkansas Withholding Tax Formula",
@@ -55,7 +61,8 @@
       "status": "Current",
       "effectiveDate": "Unknown",
       "url": "https://www.dfa.arkansas.gov/income-tax/withholding-tax-branch/withholding-tax-forms-and-instructions/",
-      "notes": "Monitor standard deduction, mid-range limit and dependent allowance"
+      "notes": "Website reachable (HTTP 403)",
+      "lastChecked": "2026-12-07 17:37"
     },
     {
       "name": "AR4EC",
@@ -63,7 +70,8 @@
       "status": "Current",
       "effectiveDate": "Unknown",
       "url": "https://www.dfa.arkansas.gov/income-tax/withholding-tax-branch/withholding-tax-forms-and-instructions/",
-      "notes": "Employee withholding exemption certificate"
+      "notes": "Website reachable (HTTP 403)",
+      "lastChecked": "2026-12-07 17:37"
     }
   ]
 }
