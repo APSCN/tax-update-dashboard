@@ -1,12 +1,45 @@
-[
-  {
-    "name": "Federal Circular E",
-    "status": "Current",
-    "lastChecked": "12-07-2026"
-  },
-  {
-    "name": "Arkansas DFA Tax Tables",
-    "status": "Current",
-    "lastChecked": "12-07-2026"
-  }
-]
+{
+  "lastRefresh":"2026-12-07",
+
+  "sources":[
+    {
+      "name":"IRS Publication 15",
+      "group":"Federal",
+      "status":"Current",
+      "effectiveDate":"Unknown",
+      "notes":"Monitoring for changes"
+    },
+
+    {
+      "name":"IRS Publication 15-T",
+      "group":"Federal",
+      "status":"Current",
+      "effectiveDate":"Unknown",
+      "notes":"Monitoring for changes"
+    },
+
+    {
+      "name":"SSA FICA Wage Base",
+      "group":"Federal",
+      "status":"Current",
+      "effectiveDate":"Unknown",
+      "notes":"Monitoring for changes"
+    },
+
+    {
+      "name":"Arkansas Withholding Tax Formula",
+      "group":"State",
+      "status":"Current",
+      "effectiveDate":"Unknown",
+      "notes":"Monitoring for changes"
+    },
+
+    {
+      "name":"AR4EC",
+      "group":"State",
+      "status":"Current",
+      "effectiveDate":"Unknown",
+      "notes":"Monitoring for changes"
+    }
+  ]
+}
