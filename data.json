@@ -1,5 +1,5 @@
 {
-  "lastRefresh": "2026-12-09 03:02",
+  "lastRefresh": "2026-12-09 04:46",
   "sources": [
     {
       "name": "IRS Publication 15 Notification",
@@ -8,7 +8,7 @@
       "effectiveDate": "Unknown",
       "url": "https://www.irs.gov/forms-pubs/about-publication-15",
       "notes": "Website reachable (HTTP 200)",
-      "lastChecked": "2026-12-09 03:02"
+      "lastChecked": "2026-12-09 04:46"
     },
     {
       "name": "IRS Publication 15-T Notification",
@@ -17,7 +17,7 @@
       "effectiveDate": "Unknown",
       "url": "https://www.irs.gov/forms-pubs/about-publication-15-t",
       "notes": "Website reachable (HTTP 200)",
-      "lastChecked": "2026-12-09 03:02"
+      "lastChecked": "2026-12-09 04:46"
     },
     {
       "name": "Publication 15 Instructions",
@@ -26,7 +26,7 @@
       "effectiveDate": "Unknown",
       "url": "https://www.irs.gov/publications/p15",
       "notes": "Website reachable (HTTP 200)",
-      "lastChecked": "2026-12-09 03:02"
+      "lastChecked": "2026-12-09 04:46"
     },
     {
       "name": "Publication 15-T Instructions",
@@ -35,7 +35,7 @@
       "effectiveDate": "Unknown",
       "url": "https://www.irs.gov/publications/p15t",
       "notes": "Website reachable (HTTP 200)",
-      "lastChecked": "2026-12-09 03:02"
+      "lastChecked": "2026-12-09 04:46"
     },
     {
       "name": "SSA FICA Wage Base",
@@ -44,7 +44,7 @@
       "effectiveDate": "Unknown",
       "url": "https://www.ssa.gov/oact/cola/cbb.html",
       "notes": "Website reachable (HTTP 403)",
-      "lastChecked": "2026-12-09 03:02"
+      "lastChecked": "2026-12-09 04:46"
     },
     {
       "name": "Arkansas DFA Withholding Forms",
@@ -53,7 +53,7 @@
       "effectiveDate": "Unknown",
       "url": "https://www.dfa.arkansas.gov/income-tax/withholding-tax-branch/withholding-tax-forms-and-instructions/",
       "notes": "Website reachable (HTTP 403)",
-      "lastChecked": "2026-12-09 03:02"
+      "lastChecked": "2026-12-09 04:46"
     },
     {
       "name": "Arkansas Withholding Tax Formula",
@@ -62,7 +62,7 @@
       "effectiveDate": "Unknown",
       "url": "https://www.dfa.arkansas.gov/income-tax/withholding-tax-branch/withholding-tax-forms-and-instructions/",
       "notes": "Website reachable (HTTP 403)",
-      "lastChecked": "2026-12-09 03:02"
+      "lastChecked": "2026-12-09 04:46"
     },
     {
       "name": "AR4EC",
@@ -71,7 +71,7 @@
       "effectiveDate": "Unknown",
       "url": "https://www.dfa.arkansas.gov/income-tax/withholding-tax-branch/withholding-tax-forms-and-instructions/",
       "notes": "Website reachable (HTTP 403)",
-      "lastChecked": "2026-12-09 03:02"
+      "lastChecked": "2026-12-09 04:46"
     }
   ]
 }
